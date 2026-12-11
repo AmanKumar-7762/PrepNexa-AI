@@ -1,0 +1,554 @@
+.performance-page {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f7fc;
+  color: #172554;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Main (common Sidebar is fixed, 260px wide) */
+.performance-main {
+  flex: 1;
+  min-width: 0;
+  margin-left: 260px;
+  padding: 35px;
+}
+
+.performance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.performance-header h1 {
+  font-size: 29px;
+  margin: 0 0 7px;
+}
+
+.performance-header p {
+  color: #8491a5;
+  font-size: 14px;
+  margin: 0;
+}
+
+.performance-start-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 12px 17px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.performance-start-btn:hover {
+  background: #1d4ed8;
+}
+
+.performance-start-btn svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Demo Notice */
+.performance-demo-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  color: #1d4ed8;
+  padding: 13px 16px;
+  border-radius: 9px;
+  margin-bottom: 23px;
+}
+
+.performance-demo-notice > span {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.performance-demo-notice p {
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Statistics */
+.performance-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.performance-stat-card {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  padding: 19px;
+}
+
+.performance-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  color: #8491a5;
+  font-size: 12px;
+}
+
+.performance-stat-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.performance-stat-icon svg {
+  display: block;
+}
+
+.performance-stat-icon.blue {
+  background: #eaf2ff;
+  color: #2563eb;
+}
+
+.performance-stat-icon.purple {
+  background: #f1eaff;
+  color: #8b5cf6;
+}
+
+.performance-stat-icon.green {
+  background: #e8f9ef;
+  color: #16a34a;
+}
+
+.performance-stat-icon.orange {
+  background: #fff3df;
+  color: #ea8b16;
+}
+
+.performance-stat-card h2 {
+  font-size: 28px;
+  margin: 15px 0 5px;
+}
+
+.performance-stat-card p {
+  font-size: 11px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Common Cards */
+.performance-overview-card,
+.performance-skills-card,
+.performance-history-card {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 13px;
+  padding: 25px;
+  margin-bottom: 23px;
+}
+
+.performance-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 23px;
+}
+
+.performance-section-heading h2 {
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.performance-section-heading p {
+  color: #8491a5;
+  font-size: 12px;
+  margin: 0;
+}
+
+.performance-period {
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Overall Performance */
+.performance-overview-content {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  padding: 10px 5px;
+}
+
+.performance-score-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.performance-score-ring {
+  width: 155px;
+  height: 155px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.performance-score-inner {
+  width: 125px;
+  height: 125px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.performance-score-inner strong {
+  font-size: 37px;
+  color: #172554;
+}
+
+.performance-score-inner span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.performance-score-caption {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.performance-overview-text {
+  flex: 1;
+}
+
+.performance-level {
+  display: inline-block;
+  background: #e8f9ef;
+  color: #16a34a;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.performance-overview-text h3 {
+  font-size: 20px;
+  margin: 13px 0 8px;
+}
+
+.performance-overview-text > p {
+  color: #8491a5;
+  font-size: 12px;
+  line-height: 1.7;
+  max-width: 530px;
+  margin: 0;
+}
+
+.performance-mini-stats {
+  display: flex;
+  gap: 35px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.performance-mini-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.performance-mini-stats strong {
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.performance-mini-stats span {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+/* Skill Analysis */
+.performance-skills-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px 35px;
+}
+
+.performance-skill-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 11px;
+}
+
+.performance-skill-info strong {
+  font-size: 12px;
+}
+
+.performance-skill-info span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.performance-skill-track {
+  height: 8px;
+  background: #e8edf5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.performance-skill-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 10px;
+}
+
+/* Feedback */
+.performance-feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 23px;
+}
+
+.performance-feedback-card {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.performance-feedback-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.performance-feedback-title h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.feedback-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.feedback-icon svg {
+  display: block;
+}
+
+.strength-icon {
+  color: #16a34a;
+  background: #e8f9ef;
+}
+
+.improve-icon {
+  color: #ea8b16;
+  background: #fff3df;
+}
+
+.performance-feedback-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.performance-feedback-card li {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+/* Interview History */
+.performance-view-all {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.performance-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.performance-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.performance-table th {
+  background: #f8faff;
+  color: #8491a5;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 14px;
+}
+
+.performance-table td {
+  border-bottom: 1px solid #edf0f5;
+  padding: 16px 14px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.performance-role-cell {
+  color: #172554 !important;
+  font-weight: 700;
+}
+
+.performance-table-score {
+  color: #2563eb;
+}
+
+.performance-completed {
+  background: #e8f9ef;
+  color: #16a34a;
+  padding: 6px 9px;
+  border-radius: 15px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* CTA */
+.performance-cta {
+  background: linear-gradient(110deg, #1d4ed8, #3978f6);
+  color: white;
+  border-radius: 13px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.performance-cta h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.performance-cta p {
+  color: #dbeafe;
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.performance-cta a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: white;
+  color: #2563eb;
+  text-decoration: none;
+  padding: 12px 17px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.performance-cta a svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .performance-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Sidebar becomes a slide-in menu at 900px */
+@media (max-width: 900px) {
+  .performance-main {
+    margin-left: 0;
+    padding-top: 64px;
+  }
+}
+
+@media (max-width: 800px) {
+  .performance-main {
+    padding: 64px 16px 23px;
+  }
+
+  .performance-overview-content {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .performance-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .performance-header h1 {
+    font-size: 24px;
+  }
+
+  .performance-stats-grid,
+  .performance-skills-list,
+  .performance-feedback-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .performance-overview-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .performance-overview-text h3 {
+    font-size: 17px;
+  }
+
+  .performance-mini-stats {
+    gap: 20px;
+  }
+
+  .performance-cta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .performance-overview-card,
+  .performance-skills-card,
+  .performance-history-card {
+    padding: 19px;
+  }
+}

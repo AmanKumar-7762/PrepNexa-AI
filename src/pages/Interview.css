@@ -1,0 +1,405 @@
+
+.live-interview-page {
+  min-height: 100vh;
+  background: #f5f7fc;
+  font-family: "Segoe UI", sans-serif;
+  color: #172554;
+}
+
+.live-interview-header {
+  height: 75px;
+  background: #fff;
+  border-bottom: 1px solid #e5eaf2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6%;
+  gap: 20px;
+}
+
+.live-brand {
+  color: #172554;
+  font-size: 21px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.live-brand span {
+  background: #2563eb;
+  color: white;
+  padding: 7px 11px;
+  border-radius: 9px;
+  margin-right: 5px;
+}
+
+.live-brand b {
+  color: #2563eb;
+}
+
+.live-interview-role {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 4px;
+}
+
+.live-interview-role span {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.live-interview-role small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.exit-interview {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.exit-interview:hover {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.live-interview-content {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.live-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 27px;
+}
+
+.live-title h1 {
+  font-size: 27px;
+  margin: 0 0 7px;
+}
+
+.live-title p {
+  font-size: 13px;
+  color: #8491a5;
+  margin: 0;
+}
+
+.live-badge {
+  background: #e8f9ef;
+  color: #16a34a;
+  padding: 9px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.question-progress-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.question-progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.question-progress-info span:last-child {
+  color: #2563eb;
+}
+
+.question-progress-track {
+  height: 8px;
+  background: #e8edf5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.question-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.question-card {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 14px;
+  padding: 30px;
+}
+
+.question-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.question-number {
+  font-size: 11px;
+  font-weight: 800;
+  color: #2563eb;
+  letter-spacing: 1px;
+}
+
+.question-category {
+  background: #eaf2ff;
+  color: #2563eb;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.question-card h2 {
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 0 0 30px;
+  color: #172554;
+}
+
+.answer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.answer-section label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.answer-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  padding: 16px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  resize: vertical;
+  outline: none;
+  color: #334155;
+}
+
+.answer-section textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb15;
+}
+
+.answer-hint {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.question-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.previous-question,
+.next-question,
+.finish-interview {
+  padding: 12px 19px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.previous-question {
+  background: white;
+  border: 1px solid #dce3ed;
+  color: #64748b;
+}
+
+.previous-question:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.next-question,
+.finish-interview {
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  color: white;
+}
+
+.next-question:hover,
+.finish-interview:hover {
+  background: #1d4ed8;
+}
+
+.interview-bottom-info {
+  display: flex;
+  justify-content: space-between;
+  color: #8491a5;
+  font-size: 12px;
+  padding: 18px 5px;
+}
+
+/* Finished Screen */
+.interview-finished-page {
+  min-height: 100vh;
+  background: #f5f7fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.finished-card {
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 17px;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.finished-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  background: #e8f9ef;
+  color: #16a34a;
+  font-size: 32px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+
+.finished-card h1 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.finished-card > p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.finished-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.finished-stats div {
+  background: #f5f8ff;
+  padding: 18px 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.finished-stats strong {
+  color: #2563eb;
+  font-size: 25px;
+}
+
+.finished-stats span {
+  color: #8491a5;
+  font-size: 11px;
+}
+
+.finished-card .demo-note {
+  background: #fff8e8;
+  padding: 12px;
+  border-radius: 8px;
+  color: #946200;
+  font-size: 11px;
+}
+
+.finished-card button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 15px 0;
+}
+
+.finished-card button:hover {
+  background: #1d4ed8;
+}
+
+.finished-card a {
+  display: block;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .live-interview-header {
+    padding: 0 15px;
+  }
+
+  .live-brand {
+    font-size: 16px;
+  }
+
+  .live-interview-role {
+    display: none;
+  }
+
+  .live-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .live-title h1 {
+    font-size: 23px;
+  }
+
+  .question-card {
+    padding: 20px;
+  }
+
+  .question-card h2 {
+    font-size: 18px;
+  }
+
+  .question-navigation {
+    flex-direction: column;
+  }
+
+  .question-navigation button {
+    width: 100%;
+  }
+
+  .interview-bottom-info {
+    flex-direction: column;
+    gap: 9px;
+  }
+}

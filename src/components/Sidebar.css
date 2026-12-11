@@ -1,0 +1,229 @@
+/* ================================
+   SIDEBAR MAIN
+================================ */
+
+.common-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e8eaf0;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 1100;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.common-sidebar.open {
+  transform: translateX(0);
+}
+
+/* ================================
+   BRAND
+================================ */
+
+.common-sidebar-brand {
+  padding: 0 12px 20px;
+}
+
+.common-sidebar-brand h2 {
+  font-size: 23px;
+  font-weight: 800;
+  color: #172554;
+  margin: 0;
+}
+
+.common-sidebar-brand h2 span {
+  color: #2563eb;
+}
+
+/* ================================
+   MENU
+================================ */
+
+.common-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.common-sidebar-heading {
+  font-size: 11px;
+  font-weight: 700;
+  color: #9299a8;
+  letter-spacing: 1.2px;
+  padding: 0 12px;
+  margin: 10px 0;
+}
+
+.common-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #596174;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.common-sidebar-link:hover {
+  background: #f0f5ff;
+  color: #2563eb;
+}
+
+.common-sidebar-link.active {
+  background: #eaf1ff;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/* ICON (updated for lucide-react) */
+.common-sidebar-icon {
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+}
+
+.common-sidebar-icon svg {
+  display: block;
+}
+
+/* ================================
+   BOTTOM MENU
+================================ */
+
+.common-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid #edf0f4;
+}
+
+.common-logout {
+  margin-top: 7px;
+  font-family: inherit;
+}
+
+.common-logout:hover {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+/* ================================
+   HAMBURGER BUTTON
+================================ */
+
+.common-hamburger {
+  display: none;
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  left: auto;
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  z-index: 1200;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.common-hamburger span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: #172554;
+  border-radius: 3px;
+}
+
+/* ================================
+   SIDEBAR OVERLAY
+================================ */
+
+.common-sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  z-index: 1050;
+}
+
+/* ================================
+   TABLET, SPLIT SCREEN & MOBILE
+================================ */
+
+@media (max-width: 900px) {
+  .common-hamburger {
+    display: flex !important;
+  }
+
+  .common-sidebar {
+    width: 280px;
+    max-width: 85vw;
+    padding-top: 60px;
+  }
+
+  .common-sidebar-overlay {
+    display: block;
+  }
+}
+
+/* ================================
+   DESKTOP
+================================ */
+
+@media (min-width: 901px) {
+  .common-hamburger {
+    display: none !important;
+  }
+
+  .common-sidebar {
+    transform: translateX(0);
+  }
+
+  .common-sidebar-overlay {
+    display: none !important;
+  }
+}
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+  .common-sidebar {
+    width: 260px;
+    max-width: 85vw;
+  }
+
+  .common-hamburger {
+    width: 34px;
+    height: 34px;
+    top: 10px;
+    right: 10px;
+  }
+}
